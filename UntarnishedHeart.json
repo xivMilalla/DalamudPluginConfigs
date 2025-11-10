@@ -2,7 +2,7 @@
   "$type": "UntarnishedHeart.Configuration, UntarnishedHeart",
   "Version": 0,
   "LeaderMode": true,
-  "AutoRecommendGear": false,
+  "AutoRecommendGear": true,
   "RunTimes": -1,
   "Presets": [
     {
@@ -18951,6 +18951,6 @@
       "IsValid": true
     }
   ],
-  "CurrentExecutionMode": 0,
+  "CurrentExecutionMode": 1,
   "SelectedRouteIndex": -1
 }
